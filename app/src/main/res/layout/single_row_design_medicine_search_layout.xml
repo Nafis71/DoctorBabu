@@ -14,10 +14,10 @@
 
         <ImageView
             android:id="@+id/medicinePicture"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
             android:layout_centerVertical="true"
-            android:layout_marginStart="10dp"
+            android:layout_marginStart="15dp"
             android:layout_alignParentStart="true"
             android:scaleType="centerCrop">
 
@@ -27,7 +27,7 @@
             android:id="@+id/medicineName"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginStart="5dp"
+            android:layout_marginStart="15dp"
             android:layout_marginTop="10dp"
             android:layout_toEndOf="@+id/medicinePicture"
             android:fontFamily="@font/roboto"
@@ -43,7 +43,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_below="@+id/medicineName"
-            android:layout_marginStart="5dp"
+            android:layout_marginStart="15dp"
             android:layout_toEndOf="@+id/medicinePicture"
             android:fontFamily="@font/roboto"
             android:padding="3dp"
@@ -56,7 +56,7 @@
             android:layout_width="170dp"
             android:layout_height="wrap_content"
             android:layout_below="@+id/medicineDosage"
-            android:layout_marginStart="5dp"
+            android:layout_marginStart="15dp"
             android:layout_toEndOf="@+id/medicinePicture"
             android:fontFamily="@font/roboto"
             android:padding="3dp"
