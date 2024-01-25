@@ -99,7 +99,7 @@
                     android:layout_marginEnd="10dp"
                     android:layout_toEndOf="@+id/infoImage"
                     android:fontFamily="@font/roboto"
-                    android:text="Note : If you turn off, you will not receive any appointments."
+                    android:text="Note : If you turn it off, you will not receive any appointments."
                     android:textColor="@color/black"
                     android:textSize="13sp"
                     android:textStyle="normal"></TextView>
