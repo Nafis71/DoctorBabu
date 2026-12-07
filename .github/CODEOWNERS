@@ -1,0 +1,9 @@
+# Require code-owner review on sensitive build, IDE, CI, and dependency files
+.vscode/ @Nafis71
+android/build.gradle.kts @Nafis71
+android/app/build.gradle.kts @Nafis71
+.github/ @Nafis71
+package.json @Nafis71
+package-lock.json @Nafis71
+pubspec.yaml @Nafis71
+pubspec.lock @Nafis71
